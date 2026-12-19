@@ -52,6 +52,7 @@
 * **[Microsoft Building Footprints](https://github.com/microsoft/BuildingFootprints)** - Open GeoJSON data providing AI-generated building footprints for over 1.2 billion buildings globally.
 * **[opengeos/planet-open-data](https://github.com/opengeos/planet-open-data)** - Footprints of Planet Open Data as GeoJSON.
 * **[Overture Maps Foundation](https://overturemaps.org/)** - Open map data project backed by AWS, Meta, Microsoft, and TomTom. Releases global POI, buildings, transportation, and admin boundary datasets as GeoJSON/Parquet.
+* **[carrabre/japan-tea-regions-geo-data](https://github.com/carrabre/japan-tea-regions-geo-data)** - Verified RFC 7946 GeoJSON (`EPSG:4326` / WGS 84), flat CSV, structured JSON, and 14-row seasonal harvest calendar covering Japan's 19 tea-growing prefectures compiled from MAFF Crop Statistics (Japan PDL 1.0), released under CC BY 4.0 with Python, R, and Leaflet examples.
 
 ## 🔄 Format Converters
 
